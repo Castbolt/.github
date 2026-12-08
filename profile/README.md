@@ -17,4 +17,8 @@
 ### Links
 
 - Games: [castbolt.itch.io](https://castbolt.itch.io)
+- YouTube: [@castbolt](https://www.youtube.com/@castbolt)
 - Bluesky: [@castbolt.bsky.social](https://bsky.app/profile/castbolt.bsky.social)
+- Instagram: [@castbolt.games](https://www.instagram.com/castbolt.games)
+- Threads: [@castbolt.games](https://www.threads.com/@castbolt.games)
+- Reddit: [u/Castbolt](https://www.reddit.com/user/Castbolt)
