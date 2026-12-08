@@ -22,4 +22,5 @@
 - Instagram: [@castbolt.games](https://www.instagram.com/castbolt.games)
 - Threads: [@castbolt.games](https://www.threads.com/@castbolt.games)
 - X: [@castbolt_games](https://x.com/castbolt_games)
+- TikTok: [@castbolt](https://www.tiktok.com/@castbolt)
 - Reddit: [u/Castbolt](https://www.reddit.com/user/Castbolt)
