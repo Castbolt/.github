@@ -21,4 +21,5 @@
 - Bluesky: [@castbolt.bsky.social](https://bsky.app/profile/castbolt.bsky.social)
 - Instagram: [@castbolt.games](https://www.instagram.com/castbolt.games)
 - Threads: [@castbolt.games](https://www.threads.com/@castbolt.games)
+- X: [@castbolt_games](https://x.com/castbolt_games)
 - Reddit: [u/Castbolt](https://www.reddit.com/user/Castbolt)
