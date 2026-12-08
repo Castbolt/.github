@@ -1,7 +1,6 @@
 ![Castbolt — Games & Dev Tools](banner.png)
 
 **Castbolt** is an indie developer building open-source tools for **Godot 4** and tactile procedural games.
-0% AI art. 0% AI voice. MIT where it's code.
 
 ### Tools
 
